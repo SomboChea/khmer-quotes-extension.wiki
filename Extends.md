@@ -6,4 +6,5 @@ Welcome to the khmer-quotes-extension wiki!
 * Pin on top (pin the quote on the first page or first loaded)
 * Improve the dictionary
 * Improve user's statistics
+* User's quotes (have backend for user entry quote or request for publish their quotes)
 * other more...
