@@ -8,4 +8,5 @@ Welcome to the khmer-quotes-extension wiki!
 * Improve user's statistics
 * User's quotes (have backend for user entry quote or request for publish their quotes)
 * User data sync and saved
+* Updatable and auto updating the extension
 * other more...
